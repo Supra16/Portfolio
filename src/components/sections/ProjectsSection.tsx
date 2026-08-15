@@ -24,11 +24,25 @@ export function ProjectsSection() {
                   <div className="trophy-emblem" aria-hidden="true">
                     <span>{String(index + 1).padStart(2, "0")}</span>
                   </div>
-                  <div className="trophy-plaque">
-                    <p className="plaque-label">Featured build {String(index + 1).padStart(2, "0")}</p>
-                    <h3>{project.title}</h3>
-                    <p>{project.description}</p>
-                  </div>
+                  {project.repositoryUrl ? (
+                    <a
+                      className="trophy-plaque trophy-plaque--link"
+                      href={project.repositoryUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={`View ${project.title} on GitHub`}
+                    >
+                      <p className="plaque-label">Featured build {String(index + 1).padStart(2, "0")}</p>
+                      <h3>{project.title}</h3>
+                      <p>{project.description}</p>
+                    </a>
+                  ) : (
+                    <div className="trophy-plaque">
+                      <p className="plaque-label">Featured build {String(index + 1).padStart(2, "0")}</p>
+                      <h3>{project.title}</h3>
+                      <p>{project.description}</p>
+                    </div>
+                  )}
                 </article>
               ))}
             </div>

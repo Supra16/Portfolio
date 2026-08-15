@@ -18,7 +18,6 @@ export function CursorBasketball() {
     let targetY = -100;
     let currentX = -100;
     let currentY = -100;
-    let rotation = 0;
     let animationFrame = 0;
 
     const animate = () => {
@@ -27,9 +26,7 @@ export function CursorBasketball() {
 
       currentX += deltaX * 0.2;
       currentY += deltaY * 0.2;
-      rotation += Math.hypot(deltaX, deltaY) * 0.12;
-
-      ball.style.transform = `translate3d(${currentX}px, ${currentY}px, 0) rotate(${rotation}deg)`;
+      ball.style.transform = `translate3d(${currentX}px, ${currentY}px, 0)`;
       animationFrame = window.requestAnimationFrame(animate);
     };
 
@@ -58,6 +55,7 @@ export function CursorBasketball() {
 
   return (
     <div ref={ballRef} className="cursor-basketball" aria-hidden="true">
+      <span className="cursor-basketball__shadow" />
       <Image
         src={basketballImage}
         alt=""
