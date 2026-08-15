@@ -30,15 +30,15 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative mx-auto aspect-[4/5] w-full max-w-[320px] rounded-[2.5rem] border-4 border-orange-400/80 bg-[#172635] p-3 shadow-2xl shadow-black/40 lg:rotate-2">
-          <div className="relative h-full overflow-hidden rounded-[1.9rem] border border-white/30">
+        <div className="relative isolate mx-auto aspect-[4/5] w-full max-w-[320px] overflow-hidden rounded-[2.5rem] border-4 border-orange-400/80 bg-[#172635] p-3 shadow-2xl shadow-black/40 lg:rotate-2">
+          <div className="relative h-full w-full overflow-hidden rounded-[1.9rem] border border-white/30">
             <Image
               src={heroShot}
               alt="Suprathik Vinayakula at graduation"
               fill
               priority
               sizes="(max-width: 1024px) 320px, 300px"
-              className="object-cover object-[50%_42%]"
+              className="absolute inset-0 h-full w-full max-w-none object-cover object-[50%_42%]"
             />
           </div>
         </div>

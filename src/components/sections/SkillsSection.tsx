@@ -24,9 +24,6 @@ export function SkillsSection() {
                 <div><dt>Focus</dt><dd>Backend / Cloud / Applied AI</dd></div>
               </dl>
             </div>
-            <div className="report-grade" aria-label="Primary focus: systems engineering">
-              <span>Primary</span><strong>Systems</strong><small>Engineering</small>
-            </div>
           </header>
 
           <div className="report-summary">
